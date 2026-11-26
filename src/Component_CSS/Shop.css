@@ -1,0 +1,24 @@
+.buttonBuy{
+    color: orange;
+}
+
+.buttonSell{
+    color: green;
+}
+
+.btn{
+    width: fit-content;
+    height: 40px;
+}
+
+.btnSection{
+    display:flex;
+    justify-content: space-evenly;
+
+}
+
+.listName{
+    text-align: center;
+    list-style: none;
+    /* list-style-position: inside; */
+}
